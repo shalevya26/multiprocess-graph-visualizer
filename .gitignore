@@ -1,0 +1,8 @@
+# CLion / IDE settings
+.idea/
+cmake-build-*/
+
+# Compiled binaries & build artifacts
+sim
+dijkstra
+*.o
