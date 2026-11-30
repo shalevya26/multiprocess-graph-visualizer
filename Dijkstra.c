@@ -1,5 +1,7 @@
 #include "Dijkstra.h"
 
+/* Dijkstra shortest-path algorithm implementation */
+
 /**
  * Adds a directed edge to the adjacency list. New nodes are inserted at the
  * head of the list.

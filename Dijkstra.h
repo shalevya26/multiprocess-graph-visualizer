@@ -5,6 +5,8 @@
 #include <stdio.h>
 #include <stdlib.h>
 
+/* Dijkstra shortest-path algorithm declarations */
+
 /** * INF is defined as the maximum integer value to represent
  * nodes that are currently unreachable in the graph.
  */
